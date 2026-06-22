@@ -1,0 +1,6 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">Tempest</string>
+    <string id="ApiKeyTitle">Tempest Access Token</string>
+    <string id="StationIdTitle">Station ID</string>
+    <string id="ShowWindTitle">Show Wind Data (if your station sits where wind can't be reliably measured you can save space in the display by hiding it)</string>
+</strings>

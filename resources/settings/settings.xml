@@ -1,0 +1,11 @@
+<settings>
+    <setting propertyKey="@Properties.ApiKey" title="@Strings.ApiKeyTitle">
+        <settingConfig type="alphaNumeric" maxLength="64" />
+    </setting>
+    <setting propertyKey="@Properties.StationId" title="@Strings.StationIdTitle">
+        <settingConfig type="numeric" />
+    </setting>
+    <setting propertyKey="@Properties.ShowWind" title="@Strings.ShowWindTitle">
+        <settingConfig type="boolean" />
+    </setting>
+</settings>

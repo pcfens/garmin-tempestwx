@@ -1,0 +1,5 @@
+<properties>
+    <property id="ApiKey" type="string"></property>
+    <property id="StationId" type="number">0</property>
+    <property id="ShowWind" type="boolean">true</property>
+</properties>

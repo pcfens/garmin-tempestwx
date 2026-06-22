@@ -1,0 +1,5 @@
+project.manifest = manifest.xml
+
+# Uncomment for local testing with your API key and station ID.
+# Make sure to re-comment before building for export/release.
+# base.resourcePath = $(base.resourcePath);resources-debug

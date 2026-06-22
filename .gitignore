@@ -1,0 +1,9 @@
+# Build output
+bin/
+
+# Exported app packages
+*.prg
+*.iq
+
+# Local test credentials - don't commit real API keys
+resources-debug/properties.xml
